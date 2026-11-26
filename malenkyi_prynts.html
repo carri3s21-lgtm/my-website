@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Маленький принц — книжковий світ</title>
+<style>
+:root{--navy:#172b4d;--blue:#416b9a;--gold:#f2c66d;--cream:#fffaf0;--ink:#26364b;--soft:#edf3fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+header{padding:66px 20px 72px;text-align:center;color:white;background:linear-gradient(145deg,#142744,#426b9a);position:relative;overflow:hidden}
+header:after{content:"✦       ·          ✧       ·       ✦";position:absolute;top:18px;left:0;right:0;color:#f8d98f;letter-spacing:18px;font-size:20px}
+.eyebrow{display:inline-block;border:1px solid #ffffff80;border-radius:30px;padding:6px 14px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.12;margin:18px 0 12px}
+header p{max-width:680px;margin:0 auto;color:#edf3fb;font-size:18px}
+nav{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;background:#fff;padding:15px;position:sticky;top:0;z-index:5;box-shadow:0 3px 14px #172b4d12}
+nav a{color:var(--blue);font-weight:bold;text-decoration:none}
+nav a:hover{text-decoration:underline}
+main{max-width:1000px;margin:auto;padding:38px 20px}
+section{scroll-margin-top:76px;margin-bottom:38px}
+h2{color:var(--navy);font-size:29px;margin:0 0 12px}
+.lead{text-align:center;max-width:760px;margin:0 auto 35px}
+.hero-card{display:grid;grid-template-columns: minmax(180px, .8fr) 1.5fr;gap:25px;align-items:center;background:white;border:1px solid #e5eaf0;border-radius:20px;padding:24px;box-shadow:0 8px 24px #172b4d0d}
+.book-art{min-height:235px;border-radius:16px;background:radial-gradient(circle at 50% 38%,#f8d987 0 9%,transparent 10%),linear-gradient(160deg,#20395f,#527da9);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff;text-align:center;padding:18px}
+.book-art .star{font-size:50px;color:#ffe29a}
+.book-art strong{font-size:23px;line-height:1.2}
+.book-art small{margin-top:10px;color:#e9f0f8}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.fact{background:var(--soft);border-radius:15px;padding:18px}
+.fact strong{display:block;color:var(--blue);margin-bottom:5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:white;border:1px solid #e5eaf0;border-radius:16px;padding:20px}
+.card .emoji{font-size:34px}
+.card h3{color:var(--blue);margin:7px 0}
+.quote-box{background:#fff2d6;border-left:5px solid var(--gold);border-radius:12px;padding:22px}
+.quote-box p{margin:0}
+ul{padding-left:22px}
+li{margin:8px 0}
+footer{background:var(--navy);color:#edf3fb;text-align:center;padding:26px 16px}
+footer p{margin:4px}
+@media(max-width:650px){.hero-card{grid-template-columns:1fr}.book-art{min-height:190px}main{padding:28px 15px}nav{gap:14px;font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="eyebrow">Книжкова сторінка</span>
+  <h1>«Маленький принц»</h1>
+  <p>Історія про дружбу, любов, відповідальність і вміння бачити найважливіше серцем.</p>
+</header>
+<nav>
+  <a href="#about">Про книгу</a>
+  <a href="#characters">Герої</a>
+  <a href="#meaning">Головна думка</a>
+  <a href="#impressions">Мої враження</a>
+</nav>
+<main>
+  <section id="about">
+    <div class="lead">
+      <h2>Про книгу</h2>
+      <p>«Маленький принц» — філософська казка-притча французького письменника й льотчика Антуана де Сент-Екзюпері. Твір уперше вийшов у 1943 році. У ньому фантастична подорож поєднується з роздумами про людські стосунки.</p>
+    </div>
+    <div class="hero-card">
+      <div class="book-art">
+        <span class="star">✦</span>
+        <strong>МАЛЕНЬКИЙ<br>ПРИНЦ</strong>
+        <small>Казка-притча</small>
+      </div>
+      <div>
+        <h2>Коротко про сюжет</h2>
+        <p>Льотчик через несправність літака опиняється в пустелі Сахара. Там він зустрічає незвичайного хлопчика — Маленького принца. Новий знайомий розповідає про свою маленьку планету, троянду та подорожі іншими астероїдами.</p>
+        <p>Під час мандрівки герой знайомиться з різними дорослими й поступово краще розуміє дружбу, турботу та відповідальність.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Паспорт твору</h2>
+    <div class="facts">
+      <div class="fact"><strong>Автор</strong>Антуан де Сент-Екзюпері</div>
+      <div class="fact"><strong>Рік видання</strong>1943</div>
+      <div class="fact"><strong>Жанр</strong>Казка-притча</div>
+      <div class="fact"><strong>Основні теми</strong>Дружба, любов, добро, відповідальність</div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <h2>Головні герої</h2>
+    <div class="cards">
+      <article class="card"><div class="emoji">👑</div><h3>Маленький принц</h3><p>Допитливий хлопчик, який ставить важливі запитання та вчиться розуміти себе й інших.</p></article>
+      <article class="card"><div class="emoji">🌹</div><h3>Троянда</h3><p>Особлива квітка для принца. Їхні стосунки показують, що любов потребує уваги й турботи.</p></article>
+      <article class="card"><div class="emoji">🦊</div><h3>Лис</h3><p>Мудрий персонаж, який допомагає принцу зрозуміти цінність дружби та близькості.</p></article>
+      <article class="card"><div class="emoji">✈️</div><h3>Льотчик</h3><p>Оповідач, який зустрічає принца в пустелі й по-новому дивиться на світ.</p></article>
+    </div>
+  </section>
+
+  <section id="meaning">
+    <h2>Головна думка твору</h2>
+    <div class="quote-box">
+      <p>Книга нагадує: найважливіші речі не завжди можна побачити очима. Щоб зрозуміти людину, потрібно бути уважним до її почуттів, цінувати дружбу й відповідати за тих, кого ми приручили.</p>
+    </div>
+    <ul>
+      <li>Справжня дружба народжується завдяки часу та довірі.</li>
+      <li>Любов проявляється не лише словами, а й турботою.</li>
+      <li>Не варто судити про світ лише за зовнішністю чи багатством.</li>
+    </ul>
+  </section>
+
+  <section id="impressions">
+    <h2>Чому варто прочитати?</h2>
+    <p>«Маленький принц» — невелика за обсягом, але глибока за змістом книга. Вона підходить і дітям, і дорослим, адже кожен може знайти в ній думку, над якою захочеться замислитися.</p>
+    <p>Цей твір вчить бути добрішими, помічати почуття інших і не забувати про те, що справді має значення.</p>
+  </section>
+</main>
+<footer>
+  <p><strong>«Маленький принц» — історія, яка вчить бачити серцем.</strong></p>
+  <p>Навчальний проєкт з інформатики</p>
+</footer>
+</body>
+</html>
